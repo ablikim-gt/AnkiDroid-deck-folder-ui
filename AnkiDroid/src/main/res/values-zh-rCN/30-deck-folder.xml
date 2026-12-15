@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <string name="deck_picker_up_one_level">返回上一级</string>
+    <string name="deck_picker_root_label">全部牌组</string>
+    <string name="deck_picker_folder_icon_description">文件夹：%1$s</string>
+    <string name="deck_picker_deck_icon_description">牌组：%1$s</string>
+    <string name="deck_name_invalid_separator">牌组名不能包含“::”</string>
+</resources>

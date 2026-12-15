@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!--
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  ~ Strings added for folder-style deck browsing.
+  -->
+<resources>
+    <string name="deck_picker_up_one_level" comment="Action to go back to the parent folder in the deck list">Up one level</string>
+    <string name="deck_picker_root_label" comment="Breadcrumb label of the root level of the deck list">All decks</string>
+    <string name="deck_picker_folder_icon_description" comment="Accessibility description of a folder icon in the deck grid. %1$s is the deck name">Folder: %1$s</string>
+    <string name="deck_picker_deck_icon_description" comment="Accessibility description of a deck icon in the deck grid. %1$s is the deck name">Deck: %1$s</string>
+    <string name="deck_name_invalid_separator" comment="Error shown when a deck name contains the hierarchy separator">A deck name cannot contain the “::” separator</string>
+</resources>
